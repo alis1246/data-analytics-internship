@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+ipykernel
+openpyxl
+requests
+beautifulsoup4
+sqlalchemy
+psycopg2-binary
+python-dotenv
