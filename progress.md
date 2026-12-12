@@ -9,7 +9,7 @@
 - [✔] Day 4 — SQL Fundamentals
 - [✔] Day 5 — Intermediate SQL
 - [✔] Day 6 — Advanced SQL
-- [ ] Day 7 — SQL Business Case Study
+- [✔] Day 7 — SQL Business Case Study
 
 ## Phase 3 — Python
 - [ ] Day 8 — Python Fundamentals
