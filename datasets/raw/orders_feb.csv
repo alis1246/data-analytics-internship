@@ -1,0 +1,5 @@
+OrderID,CustomerID,Product,Amount
+8005,102,Keyboard,1600
+8006,104,Mouse,900
+8007,105,Laptop,52000
+8008,101,Monitor,8200

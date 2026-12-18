@@ -12,9 +12,9 @@
 - [✔] Day 7 — SQL Business Case Study
 
 ## Phase 3 — Python
-- [ ] Day 8 — Python Fundamentals
-- [ ] Day 9 — NumPy and Pandas
-- [ ] Day 10 — Data Cleaning
+- [✔] Day 8 — Python Fundamentals
+- [✔] Day 9 — NumPy and Pandas
+- [✔] Day 10 — Data Cleaning
 - [ ] Day 11 — Exploratory Data Analysis
 - [ ] Day 12 — Data Visualization
 

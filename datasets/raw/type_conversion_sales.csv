@@ -1,0 +1,11 @@
+OrderID,Customer,Quantity,UnitPrice,OrderDate,PaymentMethod
+3001,Rahul,2,750.50,05-01-2026,UPI
+3002,Anjali,3,450.00,06-01-2026,Card
+3003,Karan,4,8500,07-01-2026,Cash
+3004,Priya,invalid,1200,08-01-2026,UPI
+3005,Amit,5,"₹2,500",09-01-2026,Card
+3006,Neha,2,750,invalid,Cash
+3007,Mehul,3,1800,11-01-2026,UPI
+3008,Diya,,950,12-01-2026,Card
+3009,Rahul,6,1250,13-01-2026,UPI
+3010,Karan,2,3000,14-01-2026,Cash

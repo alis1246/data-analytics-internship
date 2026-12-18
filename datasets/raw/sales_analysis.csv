@@ -1,0 +1,13 @@
+OrderID,Customer,Product,Category,City,Quantity,UnitPrice,Revenue
+9001,Rahul,Keyboard,Accessories,Vadodara,2,750,1500
+9002,Anjali,Mouse,Accessories,Ahmedabad,3,450,1350
+9003,Karan,Monitor,Electronics,Surat,1,8500,8500
+9004,Priya,Laptop,Electronics,Vadodara,1,55000,55000
+9005,Amit,Keyboard,Accessories,Ahmedabad,4,750,3000
+9006,Neha,Mouse,Accessories,Surat,2,450,900
+9007,Mehul,Monitor,Electronics,Vadodara,2,8500,17000
+9008,Diya,Laptop,Electronics,Ahmedabad,1,55000,55000
+9009,Rahul,Mouse,Accessories,Surat,5,450,2250
+9010,Anjali,Keyboard,Accessories,Vadodara,3,750,2250
+9011,Karan,Laptop,Electronics,Surat,1,55000,55000
+9012,Priya,Monitor,Electronics,Ahmedabad,2,8500,17000

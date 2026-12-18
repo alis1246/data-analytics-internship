@@ -1,0 +1,11 @@
+OrderID,Customer,Product,Quantity,UnitPrice,OrderDate,City,PaymentMethod
+1001,Rahul,Keyboard,2,750,2026-01-05,Vadodara,UPI
+1002,Anjali,Mouse,,450,2026-01-06,Ahmedabad,Card
+1003,,Monitor,1,8500,2026-01-07,Surat,UPI
+1004,Karan,Laptop,1,,2026-01-08,Vadodara,Cash
+1005,Priya,Keyboard,3,750,,Ahmedabad,UPI
+1006,Amit,Mouse,2,450,2026-01-10,,Card
+1007,Neha,Monitor,,8500,2026-01-11,Surat,
+1008,Rahul,Keyboard,2,750,2026-01-05,Vadodara,UPI
+1009,Mehul,Laptop,1,55000,2026-01-13,Vadodara,Card
+1010,Diya,Mouse,4,450,2026-01-14,Ahmedabad,UPI

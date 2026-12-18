@@ -1,0 +1,11 @@
+OrderID,Customer,Product,City,PaymentMethod,Quantity
+2001, Rahul ,Keyboard,Vadodara,UPI,2
+2002,ANJALI,Mouse,vadodara,upi payment,1
+2003,Karan,Monitor,VADODARA,Credit Card,1
+2004, Priya ,Laptop,Baroda,CASH,1
+2005,Amit,Keyboard,Ahmedabad,UPI,3
+2006,Neha,Mouse,Ahemdabad,Card Payment,2
+2007,RAHUL,Monitor, surat ,Cash Payment,1
+2008,Diya,Laptop,SURAT,UPI,1
+2009,Mehul,Keyboard, Baroda ,UPI Payment,4
+2010,Anjali,Mouse,AHMEDABAD,upi,2

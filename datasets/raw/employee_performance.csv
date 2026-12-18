@@ -1,0 +1,11 @@
+EmployeeID,Name,Department,Salary,Performance,Experience,City
+7001,Rahul,IT,45000,Excellent,2,Vadodara
+7002,Anjali,HR,35000,Good,3,Ahmedabad
+7003,Karan,IT,60000,Average,5,Surat
+7004,Priya,Finance,50000,Excellent,4,Vadodara
+7005,Amit,HR,30000,Poor,1,Ahmedabad
+7006,Neha,IT,75000,Good,7,Surat
+7007,Mehul,Finance,55000,Average,6,Vadodara
+7008,Diya,IT,40000,Excellent,2,Ahmedabad
+7009,Rahul,HR,38000,Good,3,Surat
+7010,Karan,Finance,65000,Poor,8,Vadodara

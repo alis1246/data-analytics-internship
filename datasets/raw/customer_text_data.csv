@@ -1,0 +1,11 @@
+CustomerID,FullName,Email,Phone,ProductCode,ProductDescription,City
+4001," rahul   patel ","RAHUL@GMAIL.COM",9876543210,PRD-1001,Wireless Keyboard,Vadodara
+4002,"ANJALI SHAH","anjali@yahoo.com",9876543211,PRD-1002,Wireless Mouse,Ahmedabad
+4003,"karan mehta","karan123@gmail.com",9876543212,PRD-1003,Bluetooth Headphones,Surat
+4004," Priya   Desai ","PRIYA@OUTLOOK.COM",9876543213,PRD-1004,Wireless Monitor,Vadodara
+4005,"AMIT SHAH","amit@gmail.com",9876543214,PRD-1005,Bluetooth Mouse,Ahmedabad
+4006,"neha joshi","neha@yahoo.com",9876543215,PRD-1006,Wireless Headphones,Surat
+4007," MEHUL PATEL ","mehul@gmail.com",9876543216,PRD-1007,Wireless Keyboard,Vadodara
+4008,"Diya Shah","diya@gmail.com",9876543217,PRD-1008,Bluetooth Keyboard,Ahmedabad
+4009,"Karan Mehta","karan.mehta@gmail.com",9876543218,PRD-1009,Wireless Mouse,Surat
+4010,"RAHUL PATEL","rahul.patel@gmail.com",9876543219,PRD-1010,Bluetooth Monitor,Vadodara

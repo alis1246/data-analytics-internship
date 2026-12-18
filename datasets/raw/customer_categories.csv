@@ -1,0 +1,11 @@
+CustomerID,Name,City,PaymentMethod,Satisfaction,Membership,Education
+1001,Rahul,Vadodara,UPI,Excellent,Gold,Graduate
+1002,Anjali,Ahmedabad,Card,Good,Silver,Postgraduate
+1003,Karan,Surat,Cash,Average,Bronze,Graduate
+1004,Priya,Vadodara,Card,Excellent,Gold,Postgraduate
+1005,Amit,Ahmedabad,UPI,Poor,Bronze,School
+1006,Neha,Surat,Cash,Good,Silver,Graduate
+1007,Mehul,Vadodara,UPI,Average,Gold,Postgraduate
+1008,Diya,Ahmedabad,Card,Excellent,Silver,Graduate
+1009,Rahul,Surat,Cash,Good,Bronze,School
+1010,Karan,Vadodara,UPI,Poor,Gold,Postgraduate
