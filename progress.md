@@ -15,19 +15,19 @@
 - [✔] Day 8 — Python Fundamentals
 - [✔] Day 9 — NumPy and Pandas
 - [✔] Day 10 — Data Cleaning
-- [ ] Day 11 — Exploratory Data Analysis
-- [ ] Day 12 — Data Visualization
+- [✔] Day 11 — Exploratory Data Analysis
+- [✔] Day 12 — Data Visualization
 
 ## Phase 4 — Statistics
-- [ ] Day 13 — Descriptive and Inferential Statistics
-- [ ] Day 14 — Hypothesis Testing
-- [ ] Day 15 — Correlation, Regression and Forecasting
+- [✔] Day 13 — Descriptive and Inferential Statistics
+- [✔] Day 14 — Hypothesis Testing
+- [✔] Day 15 — Correlation, Regression and Forecasting
 
 ## Phase 5 — Power BI
-- [ ] Day 16 — Power BI Fundamentals
-- [ ] Day 17 — Data Modeling and DAX
-- [ ] Day 18 — Interactive Dashboard
+- [✔] Day 16 — Power BI Fundamentals
+- [✔] Day 17 — Data Modeling and DAX
+- [✔] Day 18 — Interactive Dashboard
 
 ## Phase 6 — Professional Workflow
-- [ ] Day 19 — APIs and Automation
+- [✔] Day 19 — APIs and Automation
 - [ ] Day 20 — End-to-End Analytics
